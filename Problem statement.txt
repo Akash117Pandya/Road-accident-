@@ -1,0 +1,44 @@
+📝 Problem Statement
+
+Title: Road Accident Analysis Dashboard
+
+Objective:
+Develop a Power BI dashboard to analyze and monitor road accidents, identifying patterns by time, location, severity, vehicle type, and environmental factors. This will help traffic authorities and policymakers improve road safety and reduce casualties.
+
+Stakeholders:
+
+Traffic Police & Road Safety Departments
+
+Transport Ministry
+
+Urban Planners
+
+General Public / NGOs working on road safety
+
+Key Questions:
+
+How many accidents occurred over time (daily, monthly, yearly trends)?
+
+What proportion are Fatal, Serious, and Slight accidents?
+
+Which states/cities/districts report the highest accident rates?
+
+What are common causes (light conditions, weather, road surface)?
+
+What vehicle types are most frequently involved?
+
+How many casualties and vehicles are reported per accident?
+
+KPIs:
+
+Total Accidents
+
+Fatal Accidents %
+
+Total Casualties
+
+Accidents by Vehicle Type
+
+Accidents by Road Condition
+
+Accidents by Weather Condition
